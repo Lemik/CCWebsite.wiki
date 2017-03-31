@@ -3,3 +3,5 @@ Container and Presentational: https://medium.com/@dan_abramov/smart-and-dumb-com
 Service Workers Course from Google: https://www.udacity.com/course/offline-web-applications--ud899
 
 Mongolab: https://mlab.com/plans/pricing/#plan-type=sandbox
+
+Zeplin (Design): https://zeplin.io/pricing.html
