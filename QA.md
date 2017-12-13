@@ -1,2 +1,2 @@
-To run Tests
-npm Test
+**To run Tests** - `npm test`
+ 
