@@ -1,1 +1,2 @@
-All About QA
+To run Tests
+npm Test
